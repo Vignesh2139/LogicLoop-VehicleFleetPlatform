@@ -14,16 +14,24 @@ Logistics and transport companies struggle to manage diverse fleets consisting o
 
 ## Core Features
 
-### Role-Based Access Control The system features a simulated OTP login flow with distinct access levels:
+### Role-Based Access Control
+
+The system features a simulated OTP login flow with distinct access levels:
 - **Admin**: Full visibility across all organizations and global analytics.
 - **Manager**: Access tightly scoped to their specific organization (e.g., FleetCorp or GreenLogistics).
 - **Driver**: Restricted access showing only their assigned vehicle and immediate tasks.
 
-### Multi-Tenant Dashboard The dashboard shows simulated fleet metrics, active delivery tasks, and vehicle availability. Search filters the available records.
+### Multi-Tenant Dashboard
 
-### Vehicle & Task Management Complete registries to add, track, and update vehicles. Fleet managers can monitor battery levels, fuel status, payload capacities, and health scores. The task manager supports creating complex delivery requests with specific constraints.
+The dashboard shows simulated fleet metrics, active delivery tasks, and vehicle availability. Search filters the available records.
 
-### Comprehensive Reporting Visual analytics breaking down key performance indicators, fleet utilization by fuel type and category, and historical logs of automated scheduling decisions.
+### Vehicle & Task Management
+
+Complete registries to add, track, and update vehicles. Fleet managers can monitor battery levels, fuel status, payload capacities, and health scores. The task manager supports creating complex delivery requests with specific constraints.
+
+### Comprehensive Reporting
+
+Visual analytics breaking down key performance indicators, fleet utilization by fuel type and category, and historical logs of automated scheduling decisions.
 
 ---
 
