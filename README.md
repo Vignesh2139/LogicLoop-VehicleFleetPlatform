@@ -88,7 +88,7 @@ npm run dev
 ```
 
 **Access the application**:
-Open your browser and navigate to `http://localhost:5173`. 
+Open the local URL printed by Vite in your terminal (normally `http://localhost:5173`).
 > Use a fictional 10-digit number and any 4-digit test code to try the simulated roles. No SMS is sent.
 
 ---
