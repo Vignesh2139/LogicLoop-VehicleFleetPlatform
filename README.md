@@ -16,7 +16,7 @@ Logistics and transport companies struggle to manage diverse fleets consisting o
 
 ### Role-Based Access Control
 
-The system features a simulated OTP login flow with distinct access levels:
+The system features a simulated OTP login flow with distinct access levels for demonstration only; it is not production authentication or authorization:
 - **Admin**: Full visibility across all organizations and global analytics.
 - **Manager**: Access tightly scoped to their specific organization (e.g., FleetCorp or GreenLogistics).
 - **Driver**: Restricted access showing only their assigned vehicle and immediate tasks.
