@@ -145,7 +145,7 @@ export function scoreVehicle(vehicle, task) {
     totalScore += (categoryScore / 100) * WEIGHTS.categoryBonus;
 
     // 7. Health Score
-    const healthScore = vehicle.healthScore || 50;
+    const healthScore = vehicle.healthScore ?? 50;
     breakdown.health = Math.round(healthScore);
     totalScore += (healthScore / 100) * WEIGHTS.health;
 
@@ -233,7 +233,7 @@ export function resolveConflicts(tasks, vehicles) {
     const priorityOrder = { critical: 0, high: 1, medium: 2, low: 3 };
     const sortedTasks = [...tasks]
         .filter(t => t.status === 'pending')
-        .sort((a, b) => (priorityOrder[a.priority] || 3) - (priorityOrder[b.priority] || 3));
+        .sort((a, b) => (priorityOrder[a.priority] ?? 3) - (priorityOrder[b.priority] ?? 3));
 
     for (const task of sortedTasks) {
         const availableVehicles = vehicles.filter(v => !assignedVehicles.has(v.id));
